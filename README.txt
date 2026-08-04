@@ -1,0 +1,1 @@
+SIYA Scrunchies marketplace-style demo. Replace sample emoji visuals with your own/product photos. Live payments require secure server-side gateway integration.
